@@ -1,0 +1,13 @@
+EDUQUERY AI — START HERE
+
+1. Extract this ZIP.
+2. Open this folder in VS Code.
+3. Follow README.md > Windows setup (PowerShell).
+4. Add your Groq API key to .env (never upload .env).
+5. Run: streamlit run app.py
+6. Ask questions and verify sources.
+7. Complete tests/test_cases.csv with actual observed answers.
+8. Capture genuine screenshots in screenshots/.
+9. Push the project to GitHub.
+
+We will build and verify it one step at a time. Start by extracting the ZIP and opening the folder in VS Code.

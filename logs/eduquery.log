@@ -1,0 +1,123 @@
+2026-12-12 12:01:01 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=llama-3.3-70b-versatile
+2026-12-12 12:01:03 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:01:03 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:01:03 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=2.23
+2026-12-12 12:04:43 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:04:45 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:04:45 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:04:45 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=2.19
+2026-12-12 12:07:06 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:07:07 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:07:07 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:07:07 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.54
+2026-12-12 12:10:07 | INFO | eduquery | question_received chars=30
+2026-12-12 12:10:07 | INFO | eduquery | retrieval_complete question_chars=30 returned=4 scores=[0.758,0.496,0.332,0.302] elapsed_sec=0.039
+2026-12-12 12:10:07 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:10:11 | ERROR | eduquery | llm_request_failed model=openai/gpt-oss-120b
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\rag_pipeline.py", line 154, in answer
+    completion = client.chat.completions.create(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.AuthenticationError: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-12 12:10:39 | INFO | eduquery | question_received chars=30
+2026-12-12 12:10:39 | INFO | eduquery | retrieval_complete question_chars=30 returned=4 scores=[0.758,0.496,0.332,0.302] elapsed_sec=0.028
+2026-12-12 12:10:39 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:10:40 | INFO | eduquery | llm_request_succeeded model=openai/gpt-oss-120b elapsed_sec=0.58 answer_chars=144 sources=1
+2026-12-12 12:11:48 | INFO | eduquery | question_received chars=43
+2026-12-12 12:11:48 | INFO | eduquery | retrieval_complete question_chars=43 returned=4 scores=[0.581,0.363,0.349,0.316] elapsed_sec=0.056
+2026-12-12 12:11:48 | INFO | eduquery | retrieval_filtered relevant=0 threshold=0.60
+2026-12-12 12:11:48 | INFO | eduquery | answer_refused reason=no_relevant_context
+2026-12-12 12:12:29 | INFO | eduquery | question_received chars=43
+2026-12-12 12:12:29 | INFO | eduquery | retrieval_complete question_chars=43 returned=4 scores=[0.046,0.033,0.029,0.028] elapsed_sec=0.143
+2026-12-12 12:12:29 | INFO | eduquery | retrieval_filtered relevant=0 threshold=0.60
+2026-12-12 12:12:29 | INFO | eduquery | answer_refused reason=no_relevant_context
+2026-12-12 12:13:07 | INFO | eduquery | question_received chars=69
+2026-12-12 12:13:07 | INFO | eduquery | retrieval_complete question_chars=69 returned=4 scores=[0.876,0.354,0.294,0.257] elapsed_sec=0.046
+2026-12-12 12:13:07 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:13:08 | INFO | eduquery | llm_request_succeeded model=openai/gpt-oss-120b elapsed_sec=0.99 answer_chars=92 sources=1
+2026-12-12 12:17:31 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:17:33 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:17:33 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:17:33 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.64
+2026-12-12 12:30:43 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:30:45 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:30:45 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:30:45 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=2.19
+2026-12-12 12:34:10 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:34:11 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:34:11 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:34:11 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.43
+2026-12-12 12:35:02 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:35:03 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:35:03 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:35:03 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.82
+2026-12-12 12:35:20 | INFO | eduquery | question_received chars=30
+2026-12-12 12:35:20 | INFO | eduquery | retrieval_complete question_chars=30 returned=4 scores=[0.758,0.496,0.332,0.302] elapsed_sec=0.025
+2026-12-12 12:35:20 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:35:21 | ERROR | eduquery | llm_request_failed model=openai/gpt-oss-120b
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\rag_pipeline.py", line 154, in answer
+    completion = client.chat.completions.create(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.AuthenticationError: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-12 12:35:28 | INFO | eduquery | question_received chars=26
+2026-12-12 12:35:29 | INFO | eduquery | retrieval_complete question_chars=26 returned=4 scores=[0.826,0.387,0.330,0.315] elapsed_sec=0.026
+2026-12-12 12:35:29 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:35:29 | ERROR | eduquery | llm_request_failed model=openai/gpt-oss-120b
+Traceback (most recent call last):
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\rag_pipeline.py", line 154, in answer
+    completion = client.chat.completions.create(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\OneDrive\Documents\project\RAG_Chatbot\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.AuthenticationError: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-12-12 12:37:01 | INFO | eduquery | question_received chars=30
+2026-12-12 12:37:01 | INFO | eduquery | retrieval_complete question_chars=30 returned=4 scores=[0.758,0.496,0.332,0.302] elapsed_sec=0.025
+2026-12-12 12:37:01 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:37:02 | INFO | eduquery | llm_request_succeeded model=openai/gpt-oss-120b elapsed_sec=0.64 answer_chars=144 sources=1
+2026-12-12 12:40:50 | INFO | eduquery | question_received chars=34
+2026-12-12 12:40:50 | INFO | eduquery | retrieval_complete question_chars=34 returned=4 scores=[0.749,0.343,0.320,0.270] elapsed_sec=0.025
+2026-12-12 12:40:50 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:40:50 | INFO | eduquery | llm_request_succeeded model=openai/gpt-oss-120b elapsed_sec=0.50 answer_chars=35 sources=1
+2026-12-12 12:45:45 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=llama-3.3-70b-versatile
+2026-12-12 12:45:46 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:45:46 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:45:46 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.37
+2026-12-12 12:46:14 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=llama-3.3-70b-versatile
+2026-12-12 12:46:15 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:46:15 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:46:15 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.51
+2026-12-12 12:47:00 | INFO | eduquery | pipeline_init_started dataset=college_faq.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:47:01 | INFO | eduquery | dataset_loaded filename=college_faq.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:47:01 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:47:01 | INFO | eduquery | pipeline_ready dataset=college_faq.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.46
+2026-12-12 12:47:23 | INFO | eduquery | pipeline_init_started dataset=eduquery_upload_63f0a3f68d0fc715.csv top_k=4 threshold=0.60 model=openai/gpt-oss-120b
+2026-12-12 12:47:25 | INFO | eduquery | dataset_loaded filename=eduquery_upload_63f0a3f68d0fc715.csv original_rows=14 usable_rows=14 removed_rows=0 columns=3
+2026-12-12 12:47:25 | INFO | eduquery | documents_prepared count=14
+2026-12-12 12:47:25 | INFO | eduquery | pipeline_ready dataset=eduquery_upload_63f0a3f68d0fc715.csv rows=14 indexed=14 embedding_dim=384 elapsed_sec=1.48
+2026-12-12 12:49:13 | INFO | eduquery | question_received chars=43
+2026-12-12 12:49:13 | INFO | eduquery | retrieval_complete question_chars=43 returned=4 scores=[0.839,0.487,0.291,0.268] elapsed_sec=0.025
+2026-12-12 12:49:13 | INFO | eduquery | retrieval_filtered relevant=1 threshold=0.60
+2026-12-12 12:49:14 | INFO | eduquery | llm_request_succeeded model=openai/gpt-oss-120b elapsed_sec=0.63 answer_chars=121 sources=1
