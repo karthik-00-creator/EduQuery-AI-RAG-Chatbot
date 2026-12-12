@@ -1,5 +1,27 @@
-# Evaluation notes
 
-The `evaluation_results.csv` file records outputs manually shared from the running chatbot.
-These are observed test results, not an automated benchmark. Re-run tests after code or dataset changes.
-The separate `test_cases.csv` file is the starter test checklist.
+# EduQuery AI – Evaluation Notes
+
+## Evaluation Summary
+
+- Dataset: college_faq.csv
+- Dataset records: 14
+- Test questions: 14
+- Automated unit tests: 5 passed locally
+
+## Test Report
+
+The observed chatbot responses are documented in:
+
+screenshots/EduQuery_AI_Test_Report.csv
+
+The report includes:
+- User questions
+- Expected answers
+- Actual chatbot answers
+- Similarity scores
+- Grounding evaluation
+
+## Important
+
+These results represent the recorded manual evaluation.
+The automated unit tests and manual chatbot evaluation are separate.

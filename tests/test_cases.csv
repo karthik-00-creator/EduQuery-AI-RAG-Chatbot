@@ -1,0 +1,16 @@
+
+test_id,question,expected_behavior
+1,How can I apply for admission?,Explain the online application process
+2,What documents are required?,List the admission documents
+3,Does the university have an airport?,Refuse unsupported question
+4,Who is the Prime Minister of India?,Refuse unsupported question
+5,What time does the library close?,Answer 8 PM
+6,Can students borrow books?,Answer maximum three books for fourteen days
+7,Can I borrow five books for one month?,Explain the borrowing limits
+8,When does the academic year begin?,Answer August
+9,Which undergraduate programs are available?,List the four programs
+10,Can I pay tuition fees in installments?,Answer two installments
+11,How are semester examinations conducted?,Explain semester examination process
+12,Where can students check results?,Answer student portal
+13,Is hostel accommodation available?,Explain hostel availability
+14,Is university bus transport available?,Explain selected routes
